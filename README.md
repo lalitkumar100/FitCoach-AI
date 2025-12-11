@@ -113,11 +113,14 @@ Diet preferences
 All data is isolated per profile.
 
 ⚙️ Running the Project Locally
+
+ ```bash so you can paste directly into your README:
+
 # 1. Clone the repository
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/lalitkumar100/FitCoach-AI.git
 
 # 2. Enter the project folder
-cd <YOUR_PROJECT_NAME>
+cd FitCoach-AI
 
 # 3. Install dependencies
 npm install
@@ -129,6 +132,7 @@ VITE_SUPABASE_ANON_KEY=your_supabase_key
 # 5. Start the development server
 npm run dev
 
+```
 🌐 Deployment
 
 You can deploy this project on:
