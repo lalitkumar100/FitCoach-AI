@@ -1,73 +1,150 @@
-# Welcome to your Lovable project
+ <img width="177" height="175" alt="image-removebg-preview (4)" src="https://github.com/user-attachments/assets/64d40805-f4e4-4ef2-aafa-f091476ab175" />
+ FitCoach AI
 
-## Project info
+FitCoach AI is a modern fitness assistant designed to deliver personalized workouts, diet recommendations, and progress insights. The app features a dark, fitness-themed UI and supports multiple user profiles, making it perfect for individuals or families using a single device.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+📌 Project Overview
 
-## How can I edit this code?
+FitCoach AI provides:
 
-There are several ways of editing your application.
+Personalized workout plans
 
-**Use Lovable**
+Custom diet suggestions
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Fitness-focused dark UI theme
 
-Changes made via Lovable will be committed automatically to this repo.
+Support for multiple user profiles
 
-**Use your preferred IDE**
+User progress tracking
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Secure login & database storage using Supabase
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+The goal of this project is to create a simple, fast, and effective AI-powered fitness companion that adapts to each user's goals and lifestyle.
 
-Follow these steps:
+🛠️ Tech Stack
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+This project uses:
 
-# Step 2: Navigate to the project directory.
+React + TypeScript
+
+Vite
+
+Tailwind CSS
+
+shadcn-ui
+
+Supabase (Auth + Database + Storage)
+
+The UI is built with a dark, sleek, and fitness-oriented design.
+
+🗄️ Supabase Integration
+
+Supabase handles user authentication and all application data.
+Key features used:
+
+🔐 Authentication
+
+Email/password login
+
+Multiple profiles under one account (e.g., "My Profile", "Dad", "Friend", etc.)
+
+🧾 Database
+
+Stores:
+
+User profiles
+
+Fitness goals
+
+Workout plans
+
+Diet plans
+
+Progress history
+
+📦 Storage
+
+(If needed)
+
+Profile photos
+
+Progress images
+
+🔒 Security
+
+Row Level Security (RLS) enabled
+
+Safe access based on user session
+
+🌙 Dark & Fitness-Themed UI
+
+The entire interface is styled with:
+
+Dark backgrounds
+
+High-contrast fitness colors
+
+Clean typography
+
+Smooth animations through shadcn-ui
+
+It provides a premium gym-app look.
+
+👥 Multiple Profiles Support
+
+Users can create and switch between multiple fitness profiles, for example:
+
+Personal fitness profile
+
+Partner / Family member profiles
+
+Separate profiles for bulking/cutting phases
+
+Each profile stores:
+
+Personal stats
+
+Goals
+
+Workout histories
+
+Diet preferences
+
+All data is isolated per profile.
+
+⚙️ Running the Project Locally
+# 1. Clone the repository
+git clone <YOUR_REPOSITORY_URL>
+
+# 2. Enter the project folder
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# 3. Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 4. Add your Supabase credentials in .env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_key
+
+# 5. Start the development server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+🌐 Deployment
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+You can deploy this project on:
 
-**Use GitHub Codespaces**
+Vercel
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Netlify
 
-## What technologies are used for this project?
+Cloudflare Pages
 
-This project is built with:
+Just include your Supabase environment variables in your hosting platform.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+To build:
 
-## How can I deploy this project?
+npm run build
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+📄 License
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+You can use, edit, or extend this project freely for personal or educational purposes.
