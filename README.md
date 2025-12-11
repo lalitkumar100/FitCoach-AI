@@ -4,46 +4,30 @@
 FitCoach AI is a modern fitness assistant designed to deliver personalized workouts, diet recommendations, and progress insights. The app features a dark, fitness-themed UI and supports multiple user profiles, making it perfect for individuals or families using a single device.
 
 📌 Project Overview
-
-FitCoach AI provides:
-
-Personalized workout plans
-
-Custom diet suggestions
-
-Fitness-focused dark UI theme
-
-Support for multiple user profiles
-
-User progress tracking
-
-Secure login & database storage using Supabase
-
-The goal of this project is to create a simple, fast, and effective AI-powered fitness companion that adapts to each user's goals and lifestyle.
+-FitCoach AI provides:
+-Personalized workout plans
+-Custom diet suggestions
+-Fitness-focused dark UI theme
+-Support for multiple user profiles
+-User progress tracking
+-Secure login & database storage using Supabase
+-The goal of this project is to create a simple, fast, and effective AI-powered fitness companion that adapts to each user's goals and lifestyle.
 
 🛠️ Tech Stack
-
-This project uses:
-
-React + TypeScript
-
-Vite
-
-Tailwind CSS
-
-shadcn-ui
-
-Supabase (Auth + Database + Storage)
+-This project uses:
+-React + TypeScript
+-Vite
+-Tailwind CSS
+-shadcn-ui
+-Supabase (Auth + Database + Storage)
 
 The UI is built with a dark, sleek, and fitness-oriented design.
 
 🗄️ Supabase Integration
-
 Supabase handles user authentication and all application data.
 Key features used:
 
 🔐 Authentication
-
 Email/password login
 
 Multiple profiles under one account (e.g., "My Profile", "Dad", "Friend", etc.)
@@ -51,66 +35,57 @@ Multiple profiles under one account (e.g., "My Profile", "Dad", "Friend", etc.)
 🧾 Database
 
 Stores:
-
-User profiles
-
-Fitness goals
-
-Workout plans
-
-Diet plans
-
-Progress history
+-User profiles
+-Fitness goals
+-Workout plans
+-Diet plans
 
 📦 Storage
 
 (If needed)
-
-Profile photos
-
-Progress images
+-Profile photos
+-Progress images
 
 🔒 Security
-
-Row Level Security (RLS) enabled
-
-Safe access based on user session
+-Row Level Security (RLS) enabled
+-Safe access based on user session
 
 🌙 Dark & Fitness-Themed UI
 
-The entire interface is styled with:
-
-Dark backgrounds
-
-High-contrast fitness colors
-
-Clean typography
-
-Smooth animations through shadcn-ui
-
-It provides a premium gym-app look.
+-The entire interface is styled with:
+-Dark backgrounds
+-High-contrast fitness colors
+-Clean typography
+-Smooth animations through shadcn-ui
+-It provides a premium gym-app look.
 
 👥 Multiple Profiles Support
 
-Users can create and switch between multiple fitness profiles, for example:
+-Users can create and switch between multiple fitness profiles, for example:
+-Personal fitness profile
+-Partner / Family member profiles
+-Separate profiles for bulking/cutting phases
+-Each profile stores:
+-Personal stats
 
-Personal fitness profile
+🖼️ AI Image Generation
 
-Partner / Family member profiles
+-Generate food images based on diet plans
+-Generate workout pose images for better understanding
+-Helps users see exactly how a meal or exercise should look
 
-Separate profiles for bulking/cutting phases
+🔊 AI Voice Workout & Diet Guide
+-AI voice reads out the complete workout plan
+-Speak-out mode for hands-free training
+-AI can also narrate daily diet plan
+-Perfect for gym workouts, outdoor runs, or home exercises
 
-Each profile stores:
+📝 AI Report Generation (PDF)
 
-Personal stats
-
-Goals
-
-Workout histories
-
-Diet preferences
-
-All data is isolated per profile.
+-Automatically generate detailed fitness reports
+-Includes workouts, diet plan, user stats, and weekly progress
+-Export as PDF for offline viewing, sharing, or printing
+-Useful for trainers, coaches, or personal progression tracking
 
 ⚙️ Running the Project Locally
 
