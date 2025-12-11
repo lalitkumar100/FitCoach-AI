@@ -1,4 +1,4 @@
- <img width="177" height="175" alt="image-removebg-preview (4)" src="https://github.com/user-attachments/assets/64d40805-f4e4-4ef2-aafa-f091476ab175" />
+ <img width="20" height="20" alt="image-removebg-preview (4)" src="https://github.com/user-attachments/assets/64d40805-f4e4-4ef2-aafa-f091476ab175" />
  FitCoach AI
 
 FitCoach AI is a modern fitness assistant designed to deliver personalized workouts, diet recommendations, and progress insights. The app features a dark, fitness-themed UI and supports multiple user profiles, making it perfect for individuals or families using a single device.
