@@ -38,31 +38,52 @@ Multiple profiles under one account (e.g., "My Profile", "Dad", "Friend", etc.)
 
 🤖 AI-Generated Workout & Diet Plans
 •	Personalized workouts based on user goals, body stats, and fitness level
+
 •	Diet/meal recommendations tailored to preferences (Veg/Non-Veg, Vegan, Keto, etc.)
+
 •	Smart adjustments based on progress
+
 👥 Multiple User Profiles
 •	Create and manage multiple profiles in the same account
+
 •	Each profile has its own fitness data, goals, plans, and history
+
 🌙 Dark Fitness-Themed UI
 •	Modern, clean, and gym-friendly dark mode design
+
 •	Smooth transitions and user-focused layout
+
 🖼️ AI Image Generation
+
 •	Generate meal preview images for diet plans
+
 •	Generate workout pose images for exercise demonstrations
+
 •	Helps users clearly understand posture, form, and meal layout
+
 🔊 AI Voice Assistant
+
 •	Voice output that reads out the full workout plan
+
 •	AI can speak diet plans, meal timings, and reminders
+
 •	Hands-free mode for gym sessions or running workouts
+
 📝 AI Report Generation (PDF)
+
 •	Automatically generate detailed fitness reports
+
 •	Includes workouts, diet plan, user stats, and weekly progress
+
 •	Export as PDF for offline viewing, sharing, or printing
+
 •	Useful for trainers, coaches, or personal progression tracking
+
 🔐 Supabase Authentication & Database
-•	Secure email/password login
-•	Stores user profiles, plans, history, and images
-•	Row Level Security (RLS) for user-specific data protection
+
+--	Secure email/password login
+--	Stores user profiles, plans, history, and images
+--	Row Level Security (RLS) for user-specific data protection
 
 
 ⚙️ Running the Project Locally
