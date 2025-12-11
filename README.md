@@ -32,60 +32,38 @@ Email/password login
 
 Multiple profiles under one account (e.g., "My Profile", "Dad", "Friend", etc.)
 
-🧾 Database
 
-Stores:
--User profiles
--Fitness goals
--Workout plans
--Diet plans
+**Feautre**
 
-📦 Storage
 
-(If needed)
--Profile photos
--Progress images
-
-🔒 Security
--Row Level Security (RLS) enabled
--Safe access based on user session
-
-🌙 Dark & Fitness-Themed UI
-
--The entire interface is styled with:
--Dark backgrounds
--High-contrast fitness colors
--Clean typography
--Smooth animations through shadcn-ui
--It provides a premium gym-app look.
-
-👥 Multiple Profiles Support
-
--Users can create and switch between multiple fitness profiles, for example:
--Personal fitness profile
--Partner / Family member profiles
--Separate profiles for bulking/cutting phases
--Each profile stores:
--Personal stats
-
+🤖 AI-Generated Workout & Diet Plans
+•	Personalized workouts based on user goals, body stats, and fitness level
+•	Diet/meal recommendations tailored to preferences (Veg/Non-Veg, Vegan, Keto, etc.)
+•	Smart adjustments based on progress
+👥 Multiple User Profiles
+•	Create and manage multiple profiles in the same account
+•	Each profile has its own fitness data, goals, plans, and history
+🌙 Dark Fitness-Themed UI
+•	Modern, clean, and gym-friendly dark mode design
+•	Smooth transitions and user-focused layout
 🖼️ AI Image Generation
-
--Generate food images based on diet plans
--Generate workout pose images for better understanding
--Helps users see exactly how a meal or exercise should look
-
-🔊 AI Voice Workout & Diet Guide
--AI voice reads out the complete workout plan
--Speak-out mode for hands-free training
--AI can also narrate daily diet plan
--Perfect for gym workouts, outdoor runs, or home exercises
-
+•	Generate meal preview images for diet plans
+•	Generate workout pose images for exercise demonstrations
+•	Helps users clearly understand posture, form, and meal layout
+🔊 AI Voice Assistant
+•	Voice output that reads out the full workout plan
+•	AI can speak diet plans, meal timings, and reminders
+•	Hands-free mode for gym sessions or running workouts
 📝 AI Report Generation (PDF)
+•	Automatically generate detailed fitness reports
+•	Includes workouts, diet plan, user stats, and weekly progress
+•	Export as PDF for offline viewing, sharing, or printing
+•	Useful for trainers, coaches, or personal progression tracking
+🔐 Supabase Authentication & Database
+•	Secure email/password login
+•	Stores user profiles, plans, history, and images
+•	Row Level Security (RLS) for user-specific data protection
 
--Automatically generate detailed fitness reports
--Includes workouts, diet plan, user stats, and weekly progress
--Export as PDF for offline viewing, sharing, or printing
--Useful for trainers, coaches, or personal progression tracking
 
 ⚙️ Running the Project Locally
 
@@ -111,17 +89,13 @@ npm run dev
 🌐 Deployment
 
 You can deploy this project on:
-
 Vercel
-
 Netlify
 
 Cloudflare Pages
-
 Just include your Supabase environment variables in your hosting platform.
 
 To build:
-
 npm run build
 
 📄 License
